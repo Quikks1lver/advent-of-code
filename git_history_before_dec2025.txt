@@ -1,0 +1,170 @@
+I rewrote git history in December 2025 since apparently creator of AoC, Eric,
+doesn't want us to push Input files to our code repos. Plus, no info on puzzles.
+To honor that, I'm rewriting the history into one commit. But here's the previous commit
+history for posterity, in one file!
+
+b626cf3 2025-12-16 remove puzzle info from 2020
+11b1087 2025-12-16 remove input for 2020 and 2021
+1754b0b 2025-12-16 day 12
+913a77d 2025-12-11 typo day11
+4b864e1 2025-12-11 day 11
+53d44c5 2025-12-09 day 9 p1
+b8f0e32 2025-12-08 promise last cleanup :D
+7ab40f1 2025-12-08 more cleanup day8 lol
+1617b2b 2025-12-08 more day 8 cleanup
+d4f2b63 2025-12-08 day 8 comment
+e64628c 2025-12-08 day 8 solution, made p2 faster, too
+5f99f61 2025-12-07 typo
+c9a120c 2025-12-07 day 7
+d78a731 2025-12-07 day 6
+e260656 2025-12-05 day 5 cleanup
+67cff19 2025-12-05 day 5
+77ac0d7 2025-12-05 day 4 cleanup
+5bdc0bc 2025-12-04 day 4
+ae4721c 2025-12-03 clean code day3
+66090ef 2025-12-03 day 3, proud of this
+34fb437 2025-12-02 remove old attempt day2 code
+09120b0 2025-12-02 day2
+98e84d6 2025-12-01 day 1 done
+ffc6f7c 2025-12-01 2025 setup
+210c580 2025-11-30 add timing for 2023
+36e9c63 2024-12-28 day 25 p1 done
+659c226 2024-12-20 2024-11
+02988ce 2024-12-20 clean up 2D arr helper
+e8874bd 2024-12-20 2024-10 and some file helpers additions
+acf63a4 2024-12-19 2024-9
+e70804c 2024-12-19 2024-8 cleanup
+cc7e3a1 2024-12-19 2024 so far
+eb52dea 2024-12-19 2023 4 days
+40b16e1 2024-12-19 2022 overdue commit
+6eb63d5 2022-12-01 day1 2022
+ead0450 2021-12-20 day 8 pt2 whew
+c589bee 2021-12-19 spacing for day 8 pt1 function
+f99c51d 2021-12-19 day 8 pt1
+ee62e1a 2021-12-19 day 13 @ looks better hehe
+4b3194b 2021-12-19 day 13 both parts
+de67854 2021-12-18 further cleaned code with default dict
+b4b6fe1 2021-12-18 day 12 pt2 cleanup
+266b9db 2021-12-18 day 12 pt2 working
+e24d0fb 2021-12-16 cleaned day 12 pt1 code
+4fdc6f6 2021-12-16 day 12 pt1
+a5ff142 2021-12-16 readme update and license
+54db418 2021-12-16 cleaned day 15
+b47621c 2021-12-16 day 15 pt2
+f12dec6 2021-12-15 day 15 pt1
+4e49f54 2021-12-15 helper for 2D array inbounds checking
+5929488 2021-12-15 cleaned code more
+92a8112 2021-12-15 cleaned day 14 code
+81e3c63 2021-12-15 day 14 pt2 working
+218b846 2021-12-14 cleaned pt1 code
+59be964 2021-12-14 day 14 pt1
+2d0095a 2021-12-14 day 9
+cd8c382 2021-12-13 helper method for 2D arrays
+877cc55 2021-12-13 day 11
+fa353e1 2021-12-12 day 7
+b6fcef1 2021-12-12 day 6
+0f6a5bc 2021-12-12 day 5
+065f824 2021-12-11 readme update
+d182715 2021-12-11 put 2020 into its own folder
+b4f9c4b 2021-12-11 merged AOC over years
+29fa1d4 2021-12-11 year by year AOC
+9d924ac 2021-12-11 day 4
+1983aff 2021-12-10 day 10
+8a98cf5 2021-12-03 day 3 pt2 and code cleaning
+b36dba0 2021-12-03 day 3 pt1
+4cd45e9 2021-12-02 Merge branch 'main' of https://github.com/Quikks1lver/advent-of-code-2021 into main
+2fcc251 2021-12-02 day 2
+a2ff862 2021-12-01 Update README.md
+96686e3 2021-12-01 cleaned up day1 code and added template file
+7db7965 2021-12-01 readme creation
+45eb9b7 2021-12-01 day 1
+2a21a03 2020-12-25 results on Christmas Day 2020 =)
+c80fea8 2020-12-25 day 25
+73eac66 2020-12-25 renaming
+241235b 2020-12-25 day 17 pt2
+8273946 2020-12-25 day 17 pt1 another go
+e91e34f 2020-12-24 day 24 pt2 comeback
+93d851c 2020-12-24 reflection
+3eb18ca 2020-12-24 attempt day 24 pt2
+d54202e 2020-12-24 day 24 pt1
+0f30e72 2020-12-23 day 23 list comprehension pt1
+04577c2 2020-12-23 day 23 pt2 attempt
+b5f7232 2020-12-23 more cleanup
+dd23333 2020-12-23 day 23 pt1 cleanup
+a5129f7 2020-12-23 day 23 pt1
+e7f80d6 2020-12-22 cleanup day 22 pt2
+5ff0908 2020-12-22 day 22 pt2 xD
+3699347 2020-12-22 cleanup day 22 pt1
+614c16a 2020-12-22 OOP xD
+93822d7 2020-12-22 day 22 pt1
+51c41c2 2020-12-21 day 21 enhanced Big O
+da84d4a 2020-12-21 day 21
+5f7dd2f 2020-12-20 cleanup day20 and results folder setup
+a4e6f4f 2020-12-20 day 20
+1628b18 2020-12-20 cleanup and a return to the fray
+628e50c 2020-12-19 results as of 12/19
+170c0ef 2020-12-18 day 18 directions
+eaa1288 2020-12-18 day 18 pt1, no idea why not working
+5df9345 2020-12-18 white flag day 17 :(
+890fec4 2020-12-16 Update README.md
+b7f89d5 2020-12-16 day 16 pt2 attempt
+9cd0e4d 2020-12-16 day 16 directions
+5efd36f 2020-12-16 day 16 pt1
+7e1b48d 2020-12-15 day 15 solved
+143a4be 2020-12-14 cleaned code
+ed164c4 2020-12-14 day 14 pt2
+50cac6f 2020-12-14 day 14 pt1
+956e5ed 2020-12-14 binary helper
+7f91dfb 2020-12-13 gitignore
+fe7c40f 2020-12-13 removed template
+cf3a12e 2020-12-13 white flag day13 pt2
+334d87f 2020-12-13 day13 description
+51509a6 2020-12-13 day 13 pt1 solved and working attempt for pt2 for small input
+6f89356 2020-12-12 cleaned day8 code
+fd7209f 2020-12-12 cleaned code
+1c14d97 2020-12-12 revenge against day 11 >=]
+524b157 2020-12-12 added day12 directions
+490219f 2020-12-12 cleaned day12 code
+3ef2f0c 2020-12-12 not proud this error took me an hour xD
+3647173 2020-12-12 removed output file
+7e4e725 2020-12-12 day 11 pt2, attempt at solution. Very close
+3402817 2020-12-12 day 12 pt1 solved
+e331124 2020-12-11 vain attempt at day 11 pt 2
+4f77cdc 2020-12-11 day 11 pt1
+6663722 2020-12-10 cleanup
+a2aa94f 2020-12-10 day 10 pt solved
+16128e9 2020-12-10 day 10 pt1 solved
+2383409 2020-12-09 day 9
+3eecfcf 2020-12-08 cleaned day8 code
+9999daf 2020-12-08 day 8 solved
+3dbb588 2020-12-07 another update to template and readme
+3217e9e 2020-12-07 changed function wording
+e84732d 2020-12-07 made template file
+6aaa74e 2020-12-07 day 7 pt 2 solved
+c225375 2020-12-07 day 7 pt1 solved
+72a104f 2020-12-06 Update README.md
+902bacd 2020-12-06 Update README.md
+40473e9 2020-12-06 changed file helper function name
+96caf36 2020-12-06 added instructions :/
+0d50aa3 2020-12-06 day 6 both parts solved
+b5df847 2020-12-05 input files renaming
+ea83ed5 2020-12-05 renaming files
+f497d08 2020-12-05 day 5 both solutions
+da3d671 2020-12-04 day 4 part 2 solved
+f2639fe 2020-12-04 day 4 pt1 solved
+7305379 2020-12-03 changed function name
+b18c1bf 2020-12-03 list comprehension =)
+80a5c54 2020-12-03 cleaned files
+856a14c 2020-12-03 day 3 both solved
+14b16a8 2020-12-02 cleanup
+da40b9f 2020-12-02 gitignore
+b5b0200 2020-12-02 day 2 part 2 solved
+04c81dd 2020-12-02 day two part one solved
+a3bb662 2020-12-01 added date
+0d9b7a3 2020-12-01 reorganization
+563dddb 2020-12-01 added file helper and renamed day one
+689e76b 2020-12-01 day one part 2 finished
+48823de 2020-12-01 updated readme
+21fecef 2020-12-01 day one problem one solved
+8d44bb0 2020-12-01 Update README.md
+329cbef 2020-12-01 Initial commit
